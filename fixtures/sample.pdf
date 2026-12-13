@@ -1,0 +1,112 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 960 540] /Contents 8 0 R /Resources << /Font << /F1 1 0 R >> >> /Annots [12 0 R 13 0 R] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 960 540] /Contents 9 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 960 540] /Contents 10 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 960 540] /Contents 11 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [2 0 R 3 0 R 4 0 R 5 0 R] /Count 4 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+8 0 obj
+<< /Length 189 >>
+stream
+q
+0.769 0.361 0.149 rg
+64 470 96 8 re
+f
+Q
+BT
+/F1 48 Tf
+64 400 Td
+(takanorip) Tj
+/F1 20 Tf
+0 -48 Td
+(PDF preview sample) Tj
+0 -64 Td
+(Go to page 3) Tj
+0 -36 Td
+(https://takanorip.com) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Length 170 >>
+stream
+BT
+/F1 28 Tf
+64 440 Td
+(Alpha) Tj
+/F1 16 Tf
+0 -48 Td
+(Alpha is the word to find in this sample.) Tj
+0 -28 Td
+(Page geometry stays 16:9, the same shape as a slide.) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Length 66 >>
+stream
+BT
+/F1 120 Tf
+64 280 Td
+(3) Tj
+/F1 20 Tf
+0 -80 Td
+(Charlie) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Length 127 >>
+stream
+BT
+/F1 36 Tf
+64 360 Td
+(End of sample) Tj
+/F1 16 Tf
+0 -40 Td
+(Use the next and previous controls to move between pages.) Tj
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [64 284 230 310] /Border [0 0 0] /A << /Type /Action /S /GoTo /D [4 0 R /Fit] >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [64 248 360 274] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://takanorip.com) >> >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000229 00000 n 
+0000000355 00000 n 
+0000000482 00000 n 
+0000000609 00000 n 
+0000000684 00000 n 
+0000000733 00000 n 
+0000000972 00000 n 
+0000001192 00000 n 
+0000001308 00000 n 
+0000001486 00000 n 
+0000001623 00000 n 
+trailer
+<< /Size 14 /Root 7 0 R >>
+startxref
+1772
+%%EOF

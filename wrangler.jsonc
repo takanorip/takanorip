@@ -1,0 +1,30 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Vite の開発サーバは cloudflare.config.ts を読む。このファイルは wrangler CLI 用。
+  "name": "takanorip-pdf-viewer",
+  "compatibility_date": "2026-12-13",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "./src/index.ts",
+  "upload_source_maps": true,
+  // HTML と PDF.js の静的ファイルはアセット。PDF 本体は R2 なので Worker が先に受ける。
+  "assets": {
+    "run_worker_first": ["/api/*", "/pdfs/*"]
+  },
+  "r2_buckets": [
+    {
+      "binding": "PDFS",
+      "bucket_name": "takanorip-pdfs"
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1
+    }
+  }
+}
