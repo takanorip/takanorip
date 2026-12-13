@@ -1,0 +1,28 @@
+{
+  "name": "takanorip",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && wrangler deploy",
+    "types": "wrangler types",
+    "check": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.worker.json",
+    "test": "node --experimental-strip-types --test src/pdf-key.test.ts",
+    "sample": "node scripts/make-sample-pdf.mjs",
+    "seed": "wrangler r2 object put takanorip-pdfs/presentations/sample.pdf --file fixtures/sample.pdf --local --content-type application/pdf -y && wrangler r2 object put takanorip-pdfs/presentations/サンプル.pdf --file fixtures/sample.pdf --local --content-type application/pdf -y"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.3",
+    "@types/node": "^26.6.12",
+    "cf": "^1.1.0",
+    "typescript": "^7.0.2",
+    "vite": "^7.3.8",
+    "wrangler": "^4.173.1"
+  }
+}

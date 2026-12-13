@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f0e8" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f4f0e8'/%3E%3Crect x='7' y='5' width='18' height='22' fill='none' stroke='%231c1915' stroke-width='2'/%3E%3Cpath d='M7 12h18' stroke='%23c45c26' stroke-width='2'/%3E%3C/svg%3E"
+    />
+    <title>書類 — takanorip</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+JP:wght@400;500&family=Instrument+Serif&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app catalog" id="app">
+      <header class="top">
+        <a class="brand" href="/">書類</a>
+        <p class="doc-title" id="docTitle">R2のPDF</p>
+        <div class="top-actions">
+          <a class="text-button" id="download" aria-disabled="true">保存</a>
+          <button type="button" id="fullscreen">全画面</button>
+        </div>
+      </header>
+      <div class="toolbar" id="toolbar">
+        <div class="cluster">
+          <button type="button" id="railToggle" aria-expanded="true" aria-controls="rail">一覧</button>
+          <button type="button" id="prev" disabled>前へ</button>
+          <label class="page-field">
+            ページ
+            <input id="pageNumber" type="number" min="1" inputmode="numeric" disabled value="1" />
+            / <span id="pageCount">0</span>
+          </label>
+          <button type="button" id="next" disabled>次へ</button>
+        </div>
+        <div class="cluster">
+          <button type="button" id="zoomOut" disabled>縮小</button>
+          <span id="zoomLabel" aria-live="polite">100%</span>
+          <button type="button" id="zoomIn" disabled>拡大</button>
+          <button type="button" id="fitWidth" aria-pressed="true" disabled>幅</button>
+          <button type="button" id="fitPage" aria-pressed="false" disabled>全体</button>
+          <button type="button" id="rotate" disabled>回転</button>
+        </div>
+        <form class="cluster find" id="findForm">
+          <input id="findQuery" type="search" placeholder="文書内を検索" aria-label="文書内を検索" disabled />
+          <button type="submit" id="findNext" disabled>次を検索</button>
+          <button type="button" id="findPrev" disabled>前を検索</button>
+          <span id="findStatus" aria-live="polite"></span>
+        </form>
+        <p class="status" id="status" role="status"></p>
+      </div>
+      <div class="workspace">
+        <button type="button" class="backdrop" id="backdrop" aria-label="一覧を閉じる"></button>
+        <aside class="rail" id="rail">
+          <section class="file-pane">
+            <h2>ファイル</h2>
+            <ul class="file-list" id="fileList"></ul>
+          </section>
+          <section class="page-pane" id="pagePane" hidden>
+            <h2>ページ</h2>
+            <ol class="page-rail" id="thumbs"></ol>
+          </section>
+        </aside>
+        <main class="stage">
+          <div id="viewerContainer" tabindex="0">
+            <div id="viewer" class="pdfViewer"></div>
+          </div>
+          <div class="stage-message" id="stageMessage"></div>
+          <form class="password" id="passwordForm" hidden>
+            <p id="passwordText"></p>
+            <input id="passwordInput" type="password" autocomplete="off" aria-label="PDFのパスワード" />
+            <div class="cluster">
+              <button type="submit">開く</button>
+              <button type="button" id="passwordCancel">戻る</button>
+            </div>
+          </form>
+        </main>
+      </div>
+    </div>
+    <script type="module" src="/src/client/main.ts"></script>
+  </body>
+</html>
